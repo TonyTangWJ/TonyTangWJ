@@ -10,7 +10,7 @@
 
 ✨ Data-Validation-PY: Validate tables by python with high capacity. With this tool, 100K rows of data can be validated in 8 seconds.
 
-✨ SAP-AutoAction: Control SAP operation automatically.
+✨ SAP-AutoAction[Public]: Control SAP operation automatically.
 
 🔭 Keep developing...
 <!--
